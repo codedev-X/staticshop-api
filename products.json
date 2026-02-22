@@ -165,10 +165,26 @@
       "rating": 3.7
     }
   ],
-  "aggregations": {
-    "sports": {
-      "count": 4,
-      "inventoryValue": 107761.87
-    }
+ "aggregations": {
+  "sports": {
+    "count": 4,
+    "inventoryValue": 107761.87
+  },
+  "electronics": {
+    "count": 5,
+    "inventoryValue": 105165.88
+  },
+  "books": {
+    "count": 6,
+    "inventoryValue": 145997.89
+  },
+  "clothing": {
+    "count": 2,
+    "inventoryValue": 56735.44
+  },
+  "home": {
+    "count": 3,
+    "inventoryValue": 22399.45
   }
+}
 }
